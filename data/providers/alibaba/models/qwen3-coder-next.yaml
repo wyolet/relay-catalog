@@ -29,6 +29,4 @@ spec:
           originalName: qwen3-coder-next:latest
         - name: qwen3-coder-next-q4-k-m
           originalName: qwen3-coder-next:q4_K_M
-        - name: qwen3-coder-next-q8-0
-          originalName: qwen3-coder-next:q8_0
-    pointer: qwen3-coder-next-q8-0
+    pointer: qwen3-coder-next-q4-k-m
