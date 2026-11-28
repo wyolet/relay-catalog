@@ -56,8 +56,6 @@ spec:
     snapshots:
         - name: gemma3-4b
           originalName: gemma3:4b
-        - name: gemma3-4b-cloud
-          originalName: gemma3:4b-cloud
     pointer: gemma3-4b
 ---
 apiVersion: relay.wyolet.dev/v1alpha3
@@ -88,8 +86,6 @@ spec:
     snapshots:
         - name: gemma3-12b
           originalName: gemma3:12b
-        - name: gemma3-12b-cloud
-          originalName: gemma3:12b-cloud
     pointer: gemma3-12b
 ---
 apiVersion: relay.wyolet.dev/v1alpha3
@@ -120,6 +116,4 @@ spec:
     snapshots:
         - name: gemma3-27b
           originalName: gemma3:27b
-        - name: gemma3-27b-cloud
-          originalName: gemma3:27b-cloud
     pointer: gemma3-27b

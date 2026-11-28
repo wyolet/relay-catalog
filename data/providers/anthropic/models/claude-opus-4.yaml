@@ -40,6 +40,10 @@ spec:
     contextWindowOutput: 64000
     contextWindowTotal: 200000
     releaseDate: "2025-11-24"
+    deprecation:
+        status: deprecated
+        sunsetDate: "2027-01-22"
+        replacement: claude-opus-5-5
     snapshots:
         - name: claude-opus-4-5
         - name: claude-opus-4-5-20251101
@@ -89,8 +93,6 @@ spec:
     releaseDate: "2026-02-04"
     snapshots:
         - name: claude-opus-4-6
-        - name: claude-opus-4-6-20260205
-          releasedAt: "2026-02-05"
     pointer: claude-opus-4-6
     # Claude Code's 1M-context addressing form (verbatim to upstream).
     aliases:
@@ -140,8 +142,6 @@ spec:
     releaseDate: "2026-04-14"
     snapshots:
         - name: claude-opus-4-7
-        - name: claude-opus-4-7-20260416
-          releasedAt: "2026-04-16"
     pointer: claude-opus-4-7
     # Claude Code's 1M-context addressing form (verbatim to upstream).
     aliases:
@@ -195,8 +195,6 @@ spec:
     releaseDate: "2026-05-28"
     snapshots:
         - name: claude-opus-4-8
-        - name: claude-opus-4-8-20260528
-          releasedAt: "2026-05-28"
     pointer: claude-opus-4-8
     # Claude Code's 1M-context addressing form (verbatim to upstream).
     aliases:

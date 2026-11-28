@@ -28,8 +28,6 @@ spec:
     snapshots:
         - name: ministral-3-3b
           originalName: ministral-3:3b
-        - name: ministral-3-3b-cloud
-          originalName: ministral-3:3b-cloud
     pointer: ministral-3-3b
 ---
 apiVersion: relay.wyolet.dev/v1alpha3
@@ -61,8 +59,6 @@ spec:
     snapshots:
         - name: ministral-3-8b
           originalName: ministral-3:8b
-        - name: ministral-3-8b-cloud
-          originalName: ministral-3:8b-cloud
     pointer: ministral-3-8b
 ---
 apiVersion: relay.wyolet.dev/v1alpha3
@@ -94,6 +90,4 @@ spec:
     snapshots:
         - name: ministral-3-14b
           originalName: ministral-3:14b
-        - name: ministral-3-14b-cloud
-          originalName: ministral-3:14b-cloud
     pointer: ministral-3-14b
