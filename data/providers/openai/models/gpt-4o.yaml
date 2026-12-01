@@ -39,8 +39,6 @@ spec:
         replacement: gpt-6-luna
     snapshots:
         - name: gpt-4o
-        - name: gpt-4o-2024-05-13
-          releasedAt: "2024-05-13"
         - name: gpt-4o-2024-08-06
           releasedAt: "2024-08-06"
         - name: gpt-4o-2024-11-20

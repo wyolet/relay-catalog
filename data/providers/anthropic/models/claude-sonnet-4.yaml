@@ -2,53 +2,6 @@
 apiVersion: relay.wyolet.dev/v1alpha3
 kind: Model
 metadata:
-    name: claude-sonnet-4-5
-    displayName: Claude Sonnet 4.5
-    owner:
-        kind: provider
-        name: anthropic
-    labels:
-        source: litellm
-        source_version: "2026-05-20"
-spec:
-    family: claude
-    productLine: sonnet
-    capabilities:
-        chat: true
-        streaming: true
-        tools: true
-        vision: true
-        promptCache: true
-        reasoning: true
-        structuredOutputs: true
-        computerUse: true
-        webSearch: true
-        fileInput: true
-        assistantPrefill: true
-    modalities:
-        input:
-            - text
-            - image
-            - file
-        output:
-            - text
-    contextWindowInput: 200000
-    contextWindowOutput: 64000
-    contextWindowTotal: 200000
-    releaseDate: "2025-09-29"
-    deprecation:
-        status: deprecated
-        sunsetDate: "2026-11-30"
-        replacement: claude-sonnet-5-5
-    snapshots:
-        - name: claude-sonnet-4-5
-        - name: claude-sonnet-4-5-20250929
-          releasedAt: "2025-09-29"
-    pointer: claude-sonnet-4-5
----
-apiVersion: relay.wyolet.dev/v1alpha3
-kind: Model
-metadata:
     name: claude-sonnet-4-6
     displayName: Claude Sonnet 4.6
     owner:

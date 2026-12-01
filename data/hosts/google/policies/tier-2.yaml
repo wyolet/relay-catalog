@@ -26,58 +26,8 @@ spec:
 apiVersion: relay.wyolet.dev/v1alpha3
 kind: RateLimit
 metadata:
-    name: google-tier-2-pro-2-5-rl
-    displayName: Gemini API Tier 2 — Gemini 2.5 Pro
-    description: "Per model: requests per minute, input tokens per minute, requests per day. Limits read from the AI Studio rate-limit page of a Tier 1 project and its tier comparison, 2026-11-24; Google sets them per project and may differ on yours."
-    owner:
-        kind: host
-        name: google
-spec:
-    enabled: true
-    rules:
-        - meter: requests
-          amount: 1000
-          window: 1m
-          strategy: sliding-window
-        - meter: tokens.input
-          amount: 5000000
-          window: 1m
-          strategy: sliding-window
-        - meter: requests
-          amount: 50000
-          window: 24h
-          strategy: sliding-window
----
-apiVersion: relay.wyolet.dev/v1alpha3
-kind: RateLimit
-metadata:
     name: google-tier-2-flash-rl
     displayName: Gemini API Tier 2 — Gemini Flash (3, 3.6, 3.8) and Gemini 4 Hydrogen
-    description: "Per model: requests per minute, input tokens per minute, requests per day. Limits read from the AI Studio rate-limit page of a Tier 1 project and its tier comparison, 2026-11-24; Google sets them per project and may differ on yours."
-    owner:
-        kind: host
-        name: google
-spec:
-    enabled: true
-    rules:
-        - meter: requests
-          amount: 2000
-          window: 1m
-          strategy: sliding-window
-        - meter: tokens.input
-          amount: 3000000
-          window: 1m
-          strategy: sliding-window
-        - meter: requests
-          amount: 100000
-          window: 24h
-          strategy: sliding-window
----
-apiVersion: relay.wyolet.dev/v1alpha3
-kind: RateLimit
-metadata:
-    name: google-tier-2-flash-2-5-rl
-    displayName: Gemini API Tier 2 — Gemini 2.5 Flash
     description: "Per model: requests per minute, input tokens per minute, requests per day. Limits read from the AI Studio rate-limit page of a Tier 1 project and its tier comparison, 2026-11-24; Google sets them per project and may differ on yours."
     owner:
         kind: host
@@ -226,18 +176,12 @@ spec:
           models:
             - google/gemini-3-1-pro-preview
             - google/gemini-3-1-pro-preview-customtools
-        - ref: google-tier-2-pro-2-5-rl
-          models:
-            - google/gemini-2-5-pro
         - ref: google-tier-2-flash-rl
           models:
             - google/gemini-3-8-flash
             - google/gemini-3-6-flash
             - google/gemini-3-flash-preview
             - google/gemini-4-hydrogen
-        - ref: google-tier-2-flash-2-5-rl
-          models:
-            - google/gemini-2-5-flash
         - ref: google-tier-2-flash-lite-rl
           models:
             - google/gemini-3-5-flash-lite

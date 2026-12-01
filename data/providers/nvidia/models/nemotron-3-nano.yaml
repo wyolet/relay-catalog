@@ -57,6 +57,4 @@ spec:
     snapshots:
         - name: nemotron-3-nano-30b
           originalName: nemotron-3-nano:30b
-        - name: nemotron-3-nano-30b-cloud
-          originalName: nemotron-3-nano:30b-cloud
     pointer: nemotron-3-nano-30b

@@ -9,7 +9,7 @@ metadata:
         kind: provider
         name: google
     labels:
-        source: google-ai-studio
+        source: google-docs
         source_version: "2026-05-21"
 spec:
     family: gemini
