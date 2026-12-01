@@ -15,6 +15,7 @@ spec:
     productLine: ocr
     capabilities:
         chat: true
+        streaming: true
         tools: false
         vision: true
         reasoning: false
@@ -24,6 +25,7 @@ spec:
             - image
         output:
             - text
+    contextWindowTotal: 131072
     releaseDate: "2026-01-30"
     snapshots:
         - name: glm-ocr-latest

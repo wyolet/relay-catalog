@@ -13,16 +13,23 @@ spec:
     family: kimi
     capabilities:
         chat: true
+        streaming: true
         tools: true
         vision: true
+        promptCache: true
         reasoning: true
+        structuredOutputs: true
+        systemMessages: true
     modalities:
         input:
             - text
             - image
         output:
             - text
+    contextWindowTotal: 262144
+    maxOutputTokens: 262144
     releaseDate: "2026-04-21"
+    knowledgeCutoff: "2025-01"
     snapshots:
         - name: kimi-k2-6-cloud
           originalName: kimi-k2.6:cloud

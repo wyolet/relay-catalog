@@ -14,9 +14,11 @@ spec:
     family: gemma
     capabilities:
         chat: true
+        streaming: true
         tools: true
         vision: true
         reasoning: true
+        systemMessages: true
     modalities:
         input:
             - text
@@ -24,7 +26,9 @@ spec:
             - audio
         output:
             - text
+    contextWindowTotal: 131072
     releaseDate: "2026-04-02"
+    knowledgeCutoff: "2025-01"
     snapshots:
         - name: gemma4-e2b
           originalName: gemma4:e2b
@@ -45,9 +49,11 @@ spec:
     family: gemma
     capabilities:
         chat: true
+        streaming: true
         tools: true
         vision: true
         reasoning: true
+        systemMessages: true
     modalities:
         input:
             - text
@@ -55,7 +61,9 @@ spec:
             - audio
         output:
             - text
+    contextWindowTotal: 131072
     releaseDate: "2026-04-02"
+    knowledgeCutoff: "2025-01"
     snapshots:
         - name: gemma4-e4b
           originalName: gemma4:e4b
@@ -82,9 +90,12 @@ spec:
     family: gemma
     capabilities:
         chat: true
+        streaming: true
         tools: true
         vision: true
         reasoning: true
+        structuredOutputs: true
+        systemMessages: true
     modalities:
         input:
             - text
@@ -92,7 +103,10 @@ spec:
             - audio
         output:
             - text
+    contextWindowTotal: 262144
+    maxOutputTokens: 32768
     releaseDate: "2026-04-02"
+    knowledgeCutoff: "2025-01"
     snapshots:
         - name: gemma4-26b
           originalName: gemma4:26b
@@ -113,9 +127,12 @@ spec:
     family: gemma
     capabilities:
         chat: true
+        streaming: true
         tools: true
         vision: true
         reasoning: true
+        structuredOutputs: true
+        systemMessages: true
     modalities:
         input:
             - text
@@ -123,7 +140,10 @@ spec:
             - audio
         output:
             - text
+    contextWindowTotal: 262144
+    maxOutputTokens: 32768
     releaseDate: "2026-04-02"
+    knowledgeCutoff: "2025-01"
     snapshots:
         - name: gemma4-31b
           originalName: gemma4:31b

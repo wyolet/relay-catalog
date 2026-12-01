@@ -14,15 +14,19 @@ spec:
     family: lfm
     capabilities:
         chat: true
+        streaming: true
         tools: false
         vision: false
         reasoning: true
+        systemMessages: true
     modalities:
         input:
             - text
         output:
             - text
+    contextWindowTotal: 32768
     releaseDate: "2026-01-20"
+    knowledgeCutoff: "2024-06"
     snapshots:
         - name: lfm2-5-thinking-latest
           originalName: lfm2.5-thinking:latest

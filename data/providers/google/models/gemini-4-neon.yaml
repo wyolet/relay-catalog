@@ -39,6 +39,7 @@ spec:
     # 65536 is the default synchronous output cap; Google's long-decode mode raises it to the full context.
     contextWindowInput: 1048576
     contextWindowOutput: 65536
+    contextWindowTotal: 1048576
     releaseDate: "2026-11-18"
     knowledgeCutoff: "2026-03"
     snapshots:

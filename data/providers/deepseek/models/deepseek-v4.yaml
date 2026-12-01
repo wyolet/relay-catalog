@@ -15,14 +15,23 @@ spec:
     productLine: pro
     capabilities:
         chat: true
+        streaming: true
         tools: true
         vision: false
+        promptCache: true
         reasoning: true
+        structuredOutputs: true
+        systemMessages: true
     modalities:
         input:
             - text
         output:
             - text
+    # DeepSeek's own models.dev entry says 1048576/393216; the API docs and most hosts serve 1000000/384000, so the model carries the served value.
+    contextWindowInput: 1000000
+    contextWindowOutput: 384000
+    contextWindowTotal: 1000000
+    maxOutputTokens: 384000
     releaseDate: "2026-08-13"
     snapshots:
         - name: deepseek-v4-pro-cloud

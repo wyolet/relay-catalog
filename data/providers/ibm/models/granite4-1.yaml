@@ -14,14 +14,18 @@ spec:
     family: granite
     capabilities:
         chat: true
+        streaming: true
         tools: true
         vision: false
         reasoning: false
+        structuredOutputs: true
+        systemMessages: true
     modalities:
         input:
             - text
         output:
             - text
+    contextWindowTotal: 131072
     releaseDate: "2026-04-29"
     snapshots:
         - name: granite4-1-3b
@@ -43,14 +47,18 @@ spec:
     family: granite
     capabilities:
         chat: true
+        streaming: true
         tools: true
         vision: false
         reasoning: false
+        structuredOutputs: true
+        systemMessages: true
     modalities:
         input:
             - text
         output:
             - text
+    contextWindowTotal: 131072
     releaseDate: "2026-04-29"
     snapshots:
         - name: granite4-1-8b

@@ -15,15 +15,20 @@ spec:
     productLine: ministral
     capabilities:
         chat: true
+        streaming: true
         tools: true
         vision: true
+        promptCache: true
         reasoning: false
+        structuredOutputs: true
+        systemMessages: true
     modalities:
         input:
             - text
             - image
         output:
             - text
+    contextWindowTotal: 262144
     releaseDate: "2025-12-02"
     snapshots:
         - name: ministral-3-3b
@@ -46,15 +51,20 @@ spec:
     productLine: ministral
     capabilities:
         chat: true
+        streaming: true
         tools: true
         vision: true
+        promptCache: true
         reasoning: false
+        structuredOutputs: true
+        systemMessages: true
     modalities:
         input:
             - text
             - image
         output:
             - text
+    contextWindowTotal: 262144
     releaseDate: "2025-12-02"
     snapshots:
         - name: ministral-3-8b
@@ -77,15 +87,20 @@ spec:
     productLine: ministral
     capabilities:
         chat: true
+        streaming: true
         tools: true
         vision: true
+        promptCache: true
         reasoning: false
+        structuredOutputs: true
+        systemMessages: true
     modalities:
         input:
             - text
             - image
         output:
             - text
+    contextWindowTotal: 262144
     releaseDate: "2025-12-02"
     snapshots:
         - name: ministral-3-14b

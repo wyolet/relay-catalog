@@ -14,15 +14,22 @@ spec:
     family: qwen
     capabilities:
         chat: true
+        streaming: true
         tools: true
         vision: true
         reasoning: true
+        structuredOutputs: true
+        systemMessages: true
     modalities:
         input:
             - text
             - image
         output:
             - text
+    contextWindowInput: 262144
+    contextWindowOutput: 65536
+    contextWindowTotal: 262144
+    maxOutputTokens: 65536
     releaseDate: "2026-04-22"
     snapshots:
         - name: qwen3-6-27b
@@ -44,15 +51,22 @@ spec:
     family: qwen
     capabilities:
         chat: true
+        streaming: true
         tools: true
         vision: true
         reasoning: true
+        structuredOutputs: true
+        systemMessages: true
     modalities:
         input:
             - text
             - image
         output:
             - text
+    contextWindowInput: 262144
+    contextWindowOutput: 65536
+    contextWindowTotal: 262144
+    maxOutputTokens: 65536
     releaseDate: "2026-04-16"
     snapshots:
         - name: qwen3-6-35b

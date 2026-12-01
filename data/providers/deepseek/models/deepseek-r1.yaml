@@ -14,14 +14,17 @@ spec:
     productLine: r
     capabilities:
         chat: true
+        streaming: true
         tools: true
         vision: false
         reasoning: true
+        systemMessages: true
     modalities:
         input:
             - text
         output:
             - text
+    contextWindowTotal: 131072
     releaseDate: "2025-01-20"
     snapshots:
         - name: deepseek-r1-8b
@@ -44,14 +47,17 @@ spec:
     productLine: r
     capabilities:
         chat: true
+        streaming: true
         tools: true
         vision: false
         reasoning: true
+        systemMessages: true
     modalities:
         input:
             - text
         output:
             - text
+    contextWindowTotal: 131072
     releaseDate: "2025-01-20"
     snapshots:
         - name: deepseek-r1-14b

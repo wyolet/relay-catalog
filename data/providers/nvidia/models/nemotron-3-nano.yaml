@@ -15,15 +15,19 @@ spec:
     productLine: nano
     capabilities:
         chat: true
+        streaming: true
         tools: true
         vision: false
         reasoning: true
+        systemMessages: true
     modalities:
         input:
             - text
         output:
             - text
+    contextWindowTotal: 262144
     releaseDate: "2026-03-16"
+    knowledgeCutoff: "2024-09"
     snapshots:
         - name: nemotron-3-nano-4b
           originalName: nemotron-3-nano:4b
@@ -45,15 +49,20 @@ spec:
     productLine: nano
     capabilities:
         chat: true
+        streaming: true
         tools: true
         vision: false
         reasoning: true
+        systemMessages: true
     modalities:
         input:
             - text
         output:
             - text
+    # NVIDIA's native window; Ollama Cloud serves it with a 1M override.
+    contextWindowTotal: 262144
     releaseDate: "2025-12-15"
+    knowledgeCutoff: "2025-06"
     snapshots:
         - name: nemotron-3-nano-30b
           originalName: nemotron-3-nano:30b
