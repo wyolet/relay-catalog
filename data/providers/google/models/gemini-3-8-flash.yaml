@@ -38,6 +38,7 @@ spec:
             - text
     contextWindowInput: 1048576
     contextWindowOutput: 65536
+    contextWindowTotal: 1048576
     releaseDate: "2026-09-02"
     snapshots:
         - name: gemini-3-8-flash

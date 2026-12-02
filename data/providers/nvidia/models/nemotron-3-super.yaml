@@ -15,15 +15,19 @@ spec:
     productLine: super
     capabilities:
         chat: true
+        streaming: true
         tools: true
         vision: false
         reasoning: true
+        systemMessages: true
     modalities:
         input:
             - text
         output:
             - text
+    contextWindowTotal: 262144
     releaseDate: "2026-03-11"
+    knowledgeCutoff: "2025-06"
     snapshots:
         - name: nemotron-3-super-latest
           originalName: nemotron-3-super:latest

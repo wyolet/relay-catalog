@@ -14,15 +14,19 @@ spec:
     family: llama
     capabilities:
         chat: true
+        streaming: true
         tools: true
         vision: false
         reasoning: false
+        systemMessages: true
     modalities:
         input:
             - text
         output:
             - text
+    contextWindowTotal: 131072
     releaseDate: "2024-09-25"
+    knowledgeCutoff: "2023-12"
     snapshots:
         - name: llama3-2-1b
           originalName: llama3.2:1b
@@ -43,15 +47,19 @@ spec:
     family: llama
     capabilities:
         chat: true
+        streaming: true
         tools: true
         vision: false
         reasoning: false
+        systemMessages: true
     modalities:
         input:
             - text
         output:
             - text
+    contextWindowTotal: 131072
     releaseDate: "2024-09-25"
+    knowledgeCutoff: "2023-12"
     snapshots:
         - name: llama3-2-3b
           originalName: llama3.2:3b

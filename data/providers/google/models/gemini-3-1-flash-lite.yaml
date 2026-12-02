@@ -37,6 +37,7 @@ spec:
             - text
     contextWindowInput: 1048576
     contextWindowOutput: 65536
+    contextWindowTotal: 1048576
     knowledgeCutoff: "2025-01-01"
     releaseDate: "2026-05-07"
     deprecation:

@@ -13,15 +13,18 @@ spec:
     family: qwen
     capabilities:
         chat: true
+        streaming: true
         tools: true
         vision: true
         reasoning: true
+        systemMessages: true
     modalities:
         input:
             - text
             - image
         output:
             - text
+    contextWindowTotal: 262144
     releaseDate: "2026-03-02"
     snapshots:
         - name: qwen3-5-2b
@@ -43,15 +46,18 @@ spec:
     family: qwen
     capabilities:
         chat: true
+        streaming: true
         tools: true
         vision: true
         reasoning: true
+        systemMessages: true
     modalities:
         input:
             - text
             - image
         output:
             - text
+    contextWindowTotal: 262144
     releaseDate: "2026-03-02"
     snapshots:
         - name: qwen3-5-4b
@@ -73,15 +79,18 @@ spec:
     family: qwen
     capabilities:
         chat: true
+        streaming: true
         tools: true
         vision: true
         reasoning: true
+        systemMessages: true
     modalities:
         input:
             - text
             - image
         output:
             - text
+    contextWindowTotal: 262144
     releaseDate: "2026-03-02"
     snapshots:
         - name: qwen3-5-9b

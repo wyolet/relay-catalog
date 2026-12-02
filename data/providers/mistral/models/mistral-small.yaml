@@ -14,15 +14,19 @@ spec:
     productLine: small
     capabilities:
         chat: true
+        streaming: true
         tools: true
         vision: true
         reasoning: false
+        structuredOutputs: true
+        systemMessages: true
     modalities:
         input:
             - text
             - image
         output:
             - text
+    contextWindowTotal: 131072
     releaseDate: "2025-06-20"
     snapshots:
         - name: mistral-small3-2-latest

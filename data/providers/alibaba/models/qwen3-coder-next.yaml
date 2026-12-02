@@ -15,14 +15,17 @@ spec:
     productLine: coder
     capabilities:
         chat: true
+        streaming: true
         tools: true
         vision: false
         reasoning: false
+        systemMessages: true
     modalities:
         input:
             - text
         output:
             - text
+    contextWindowTotal: 262144
     releaseDate: "2026-02-03"
     snapshots:
         - name: qwen3-coder-next-latest
