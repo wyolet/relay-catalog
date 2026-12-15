@@ -191,7 +191,6 @@ spec:
             - google/gemini-2-5-flash-lite
         - ref: google-tier-1-gemini-4-rl
           models:
-            - google/gemini-4-argon
             - google/gemini-4-carbon
         - ref: google-tier-1-gemini-4-neon-rl
           models:
