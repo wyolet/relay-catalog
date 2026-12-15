@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=https://relay-api.wyolet.dev/schemas/v1alpha3/HostBinding.schema.json
+apiVersion: relay.wyolet.dev/v1alpha3
+kind: HostBinding
+metadata:
+    name: gpt-6-sol-on-chatgpt
+    displayName: "GPT-6 Sol via chatgpt"
+spec:
+    model: gpt-6-sol
+    host: chatgpt
+    adapter: openai_responses
+    pricing: chatgpt-gpt-6-sol
