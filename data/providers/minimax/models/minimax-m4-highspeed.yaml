@@ -8,6 +8,7 @@ metadata:
         kind: provider
         name: minimax
     labels:
+        featured: "true"
         source: models.dev
         source_version: "2026-12-15"
 spec:
