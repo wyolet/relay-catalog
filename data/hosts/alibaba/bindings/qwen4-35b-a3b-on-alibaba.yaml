@@ -1,0 +1,12 @@
+apiVersion: relay.wyolet.dev/v1alpha3
+kind: HostBinding
+metadata:
+    name: qwen4-35b-a3b-on-alibaba
+    displayName: qwen4-35b-a3b via alibaba
+spec:
+    model: qwen4-35b-a3b
+    host: alibaba
+    adapter: openai
+    enabled: true
+    snapshots:
+        - qwen4-35b-a3b

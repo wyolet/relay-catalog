@@ -1,0 +1,12 @@
+apiVersion: relay.wyolet.dev/v1alpha3
+kind: HostBinding
+metadata:
+    name: step-5-on-stepfun
+    displayName: step-5 via stepfun
+spec:
+    model: step-5
+    host: stepfun
+    adapter: openai
+    enabled: true
+    snapshots:
+        - step-5
