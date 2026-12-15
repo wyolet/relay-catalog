@@ -1,0 +1,41 @@
+apiVersion: relay.wyolet.dev/v1alpha3
+kind: Model
+metadata:
+    name: step-5
+    displayName: Step 5
+    description: StepFun's flagship model for coding and professional knowledge work, with native text, image, and video input.
+    owner:
+        kind: provider
+        name: stepfun
+    labels:
+        featured: "true"
+        source: models.dev
+        source_version: "2026-12-15"
+spec:
+    family: step
+    capabilities:
+        chat: true
+        streaming: true
+        tools: true
+        vision: true
+        promptCache: true
+        reasoning: true
+        structuredOutputs: true
+        systemMessages: true
+    modalities:
+        input:
+            - text
+            - image
+            - video
+        output:
+            - text
+    contextWindowInput: 1000000
+    contextWindowOutput: 65536
+    contextWindowTotal: 1000000
+    maxOutputTokens: 65536
+    releaseDate: "2026-12-01"
+    enabled: true
+    snapshots:
+        - name: step-5
+          releasedAt: "2026-12-01"
+    pointer: step-5

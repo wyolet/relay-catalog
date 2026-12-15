@@ -2,10 +2,10 @@
 apiVersion: relay.wyolet.dev/v1alpha3
 kind: HostBinding
 metadata:
-    name: gpt-5-nano-on-openai
-    displayName: "GPT-5 Nano via openai"
+    name: gpt-6-3-astra-on-openai
+    displayName: "GPT-6.3 Astra via openai"
 spec:
-    model: gpt-5-nano
+    model: gpt-6-3-astra
     host: openai
     adapter: openai_responses
-    pricing: openai-gpt-5-nano
+    pricing: openai-gpt-6-3-astra

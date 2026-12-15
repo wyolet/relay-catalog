@@ -2,22 +2,25 @@
 apiVersion: relay.wyolet.dev/v1alpha3
 kind: Pricing
 metadata:
-    name: openai-o3
-    displayName: O3 pricing
+    name: alibaba-qwen4-35b-a3b
+    displayName: qwen4-35b-a3b pricing
     owner:
         kind: host
-        id: openai
+        id: alibaba
 spec:
     currency: USD
     targetModels:
-        - o3
+        - qwen4-35b-a3b
     rates:
-        - meter: tokens.input
+        - meter: tokens.cache_creation
           unit: per_million
-          amount: 2
-        - meter: tokens.output
-          unit: per_million
-          amount: 8
+          amount: 0.075
         - meter: tokens.cache_read
           unit: per_million
-          amount: 0.5
+          amount: 0.003
+        - meter: tokens.input
+          unit: per_million
+          amount: 0.06
+        - meter: tokens.output
+          unit: per_million
+          amount: 0.36

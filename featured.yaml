@@ -24,12 +24,13 @@ providers:
         - gemini-4-neon
     - provider: meta
       models:
-        - muse-ember-1-0
+        - muse-ember-1-1
         - muse-wonder-1-0
     - provider: minimax
       models:
-        - minimax-m3
         - minimax-m3-1-flash
+        - minimax-m4
+        - minimax-m4-highspeed
     - provider: mistral
       models:
         - mistral-large-4
@@ -38,16 +39,17 @@ providers:
         - kimi-k3-1-pro
     - provider: openai
       models:
-        - gpt-6-1-sol
         - gpt-6-1-terra
-        - gpt-6-2-astra
         - gpt-6-2-sol
-        - gpt-6-astra
+        - gpt-6-3-astra
         - gpt-6-luna
+    - provider: stepfun
+      models:
+        - step-5
     - provider: xai
       models:
         - grok-4-7
     - provider: zhipuai
       models:
-        - glm-5-3
         - glm-5-3-flash
+        - glm-5-4

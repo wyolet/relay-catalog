@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=https://relay-api.wyolet.dev/schemas/v1alpha3/Model.schema.json
+apiVersion: relay.wyolet.dev/v1alpha3
+kind: Model
+metadata:
+    name: qwen4-35b-a3b
+    displayName: Qwen4 35B-A3B
+    description: First open-weight Qwen4 model, a 35B mixture-of-experts with about 3B active parameters and text, image, and video input.
+    owner:
+        kind: provider
+        name: alibaba
+    labels:
+        source: models.dev
+        source_version: "2026-12-15"
+spec:
+    family: qwen
+    capabilities:
+        chat: true
+        streaming: true
+        tools: true
+        vision: true
+        promptCache: true
+        reasoning: true
+        structuredOutputs: true
+        fileInput: true
+        systemMessages: true
+    modalities:
+        input:
+            - text
+            - image
+            - video
+        output:
+            - text
+    contextWindowInput: 991808
+    contextWindowOutput: 262144
+    contextWindowTotal: 1000000
+    maxOutputTokens: 262144
+    releaseDate: "2026-12-04"
+    tags:
+        - open-weights
+    snapshots:
+        - name: qwen4-35b-a3b
+          releasedAt: "2026-12-04"
+          originalName: qwen4-35b-a3b
+    pointer: qwen4-35b-a3b

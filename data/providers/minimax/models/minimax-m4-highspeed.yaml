@@ -1,0 +1,41 @@
+apiVersion: relay.wyolet.dev/v1alpha3
+kind: Model
+metadata:
+    name: minimax-m4-highspeed
+    displayName: MiniMax-M4-Highspeed
+    description: Faster-output variant of MiniMax-M4 at twice the price.
+    owner:
+        kind: provider
+        name: minimax
+    labels:
+        featured: "true"
+        source: models.dev
+        source_version: "2026-12-15"
+spec:
+    family: minimax
+    capabilities:
+        chat: true
+        streaming: true
+        tools: true
+        vision: true
+        promptCache: true
+        reasoning: true
+        systemMessages: true
+    modalities:
+        input:
+            - text
+            - image
+            - video
+        output:
+            - text
+    contextWindowInput: 1000000
+    contextWindowOutput: 262144
+    contextWindowTotal: 1000000
+    maxOutputTokens: 262144
+    releaseDate: "2026-12-14"
+    enabled: true
+    snapshots:
+        - name: minimax-m4-highspeed
+          releasedAt: "2026-12-14"
+          originalName: MiniMax-M4-Highspeed
+    pointer: minimax-m4-highspeed

@@ -1,9 +1,8 @@
-# yaml-language-server: $schema=https://relay-api.wyolet.dev/schemas/v1alpha3/Model.schema.json
 apiVersion: relay.wyolet.dev/v1alpha3
 kind: Model
 metadata:
-    name: o3
-    displayName: O3
+    name: gpt-5-search-api
+    displayName: GPT-5 Search API
     owner:
         kind: provider
         name: openai
@@ -12,18 +11,17 @@ metadata:
         source_version: "2026-05-20"
 spec:
     family: gpt
-    productLine: o
     capabilities:
         chat: true
         streaming: true
         tools: true
+        parallelTools: true
         vision: true
         promptCache: true
-        reasoning: true
         structuredOutputs: true
-        batch: true
         webSearch: true
         fileInput: true
+        systemMessages: true
     modalities:
         input:
             - text
@@ -31,16 +29,11 @@ spec:
             - file
         output:
             - text
-    contextWindowInput: 200000
-    contextWindowOutput: 100000
-    contextWindowTotal: 200000
-    releaseDate: "2025-04-16"
-    deprecation:
-        status: deprecated
-        sunsetDate: "2026-12-11"
-        replacement: gpt-6-1-sol
+    contextWindowInput: 272000
+    contextWindowOutput: 128000
+    contextWindowTotal: 272000
     snapshots:
-        - name: o3
-        - name: o3-2025-04-16
-          releasedAt: "2025-04-16"
-    pointer: o3
+        - name: gpt-5-search-api
+        - name: gpt-5-search-api-2025-10-14
+          releasedAt: "2025-10-14"
+    pointer: gpt-5-search-api

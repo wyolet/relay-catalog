@@ -1,0 +1,12 @@
+apiVersion: relay.wyolet.dev/v1alpha3
+kind: HostBinding
+metadata:
+    name: muse-ember-1-1-on-meta
+    displayName: muse-ember-1-1 via meta
+spec:
+    model: muse-ember-1-1
+    host: meta
+    adapter: openai
+    enabled: true
+    snapshots:
+        - muse-ember-1-1

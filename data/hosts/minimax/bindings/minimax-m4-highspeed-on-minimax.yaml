@@ -1,0 +1,12 @@
+apiVersion: relay.wyolet.dev/v1alpha3
+kind: HostBinding
+metadata:
+    name: minimax-m4-highspeed-on-minimax
+    displayName: MiniMax-M4-Highspeed via minimax
+spec:
+    model: minimax-m4-highspeed
+    host: minimax
+    adapter: anthropic
+    enabled: true
+    snapshots:
+        - minimax-m4-highspeed
