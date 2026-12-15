@@ -41,4 +41,6 @@ spec:
         - name: qwen4-35b-a3b
           releasedAt: "2026-12-04"
           originalName: qwen4-35b-a3b
+        - name: qwen4-35b-a3b-ollama
+          originalName: qwen4:35b-a3b
     pointer: qwen4-35b-a3b
