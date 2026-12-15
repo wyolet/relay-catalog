@@ -1,0 +1,10 @@
+apiVersion: relay.wyolet.dev/v1alpha3
+kind: Policy
+metadata:
+  name: chatgpt-default
+  displayName: ChatGPT default
+  description: "Usage limits come from the ChatGPT plan (5-hour and weekly windows shown in Codex), not from per-minute rate limits. Anchor policy without relay-side caps."
+  owner:
+    kind: host
+    name: chatgpt
+spec: {}

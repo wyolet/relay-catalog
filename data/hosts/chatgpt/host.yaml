@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=https://relay-api.wyolet.dev/schemas/v1alpha3/Host.schema.json
+apiVersion: relay.wyolet.dev/v1alpha3
+kind: Host
+metadata:
+    name: chatgpt
+    displayName: ChatGPT (Codex)
+    description: The Codex backend behind a ChatGPT subscription. Takes a ChatGPT sign-in token and a chatgpt-account-id header, not an API key, so it serves proxy-mode traffic from Codex. Streaming Responses requests only.
+spec:
+    baseURL: https://chatgpt.com/backend-api/codex
+    path: /responses
+    pricingStrategies:
+        - sub
+    homepageURL: https://chatgpt.com/codex
+    docsURL: https://developers.openai.com/codex
+    statusPageURL: https://status.openai.com
+    icon:
+        path: /provider/openai.png
