@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=https://relay-api.wyolet.dev/schemas/v1alpha3/Pricing.schema.json
+apiVersion: relay.wyolet.dev/v1alpha3
+kind: Pricing
+metadata:
+    name: anthropic-claude-mythos-5-1
+    displayName: Claude Mythos 5.1 pricing
+    owner:
+        kind: host
+        id: anthropic
+spec:
+    currency: USD
+    targetModels:
+        - claude-mythos-5-1
+    rates:
+        - meter: tokens.input
+          unit: per_million
+          amount: 10
+        - meter: tokens.output
+          unit: per_million
+          amount: 50
+        - meter: tokens.cache_creation
+          unit: per_million
+          amount: 12.5
+        # 0.025x base input on Mythos 5.1 (vs the 0.1x standard multiplier).
+        - meter: tokens.cache_read
+          unit: per_million
+          amount: 0.25
+        - meter: tokens.cache_creation_1h
+          unit: per_million
+          amount: 20
