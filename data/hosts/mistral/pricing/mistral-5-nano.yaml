@@ -1,0 +1,23 @@
+apiVersion: relay.wyolet.dev/v1alpha3
+kind: Pricing
+metadata:
+    name: mistral-mistral-5-nano
+    displayName: mistral-5-nano pricing
+    owner:
+        kind: host
+        id: mistral
+spec:
+    currency: USD
+    targetModels:
+        - mistral-5-nano
+    rates:
+        - meter: tokens.input
+          unit: per_million
+          amount: 0.105
+        - meter: tokens.output
+          unit: per_million
+          amount: 0.3
+        - meter: tokens.cache_read
+          unit: per_million
+          amount: 0.0125
+    enabled: true

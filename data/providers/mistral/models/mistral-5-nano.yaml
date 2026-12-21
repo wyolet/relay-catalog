@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=https://relay-api.wyolet.dev/schemas/v1alpha3/Model.schema.json
+apiVersion: relay.wyolet.dev/v1alpha3
+kind: Model
+metadata:
+  name: mistral-5-nano
+  displayName: Mistral 5 Nano
+  description: Mistral's compact 95B-parameter (7B active) multimodal MoE reasoning model. In public preview.
+  owner:
+    kind: provider
+    name: mistral
+  labels:
+    source: models.dev
+    source_version: "2026-12-22"
+spec:
+  family: mistral
+  productLine: nano
+  capabilities:
+    chat: true
+    streaming: true
+    tools: true
+    vision: true
+    promptCache: true
+    reasoning: true
+    structuredOutputs: true
+    systemMessages: true
+    fileInput: true
+    reasoningEfforts:
+    - low
+    - high
+    - max
+  modalities:
+    input:
+    - text
+    - image
+    - pdf
+    output:
+    - text
+  contextWindowInput: 1048576
+  contextWindowOutput: 256000
+  contextWindowTotal: 1048576
+  maxOutputTokens: 256000
+  releaseDate: '2026-12-17'
+  tags:
+  - preview
+  enabled: true
+  snapshots:
+  - name: mistral-5-nano
+    releasedAt: '2026-12-17'
+  pointer: mistral-5-nano

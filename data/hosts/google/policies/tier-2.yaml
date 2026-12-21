@@ -182,6 +182,7 @@ spec:
             - google/gemini-3-6-flash
             - google/gemini-3-flash-preview
             - google/gemini-4-hydrogen
+            - google/gemini-helium
         - ref: google-tier-2-flash-lite-rl
           models:
             - google/gemini-3-5-flash-lite

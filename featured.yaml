@@ -11,7 +11,9 @@ providers:
         - claude-fable-5-2
         - claude-haiku-5-5
         - claude-opus-5-5
+        - claude-opus-5-6
         - claude-sonnet-5-5
+        - claude-sonnet-5-6
     - provider: deepseek
       models:
         - deepseek-v4-1-flash
@@ -22,6 +24,7 @@ providers:
         - gemini-4-carbon
         - gemini-4-hydrogen
         - gemini-4-neon
+        - gemini-helium
     - provider: meta
       models:
         - muse-ember-1-1

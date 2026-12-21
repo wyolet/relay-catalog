@@ -138,6 +138,7 @@ families:
         - name: devstral
         - name: dolphin
         - name: embed
+        - name: flash
         - name: hermes
         - name: large
         - name: leanstral
@@ -147,6 +148,7 @@ families:
         - name: ministral
         - name: mistrallite
         - name: mixtral
+        - name: nano
         - name: nemo
         - name: neural-chat
         - name: openchat
