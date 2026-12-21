@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=https://relay-api.wyolet.dev/schemas/v1alpha3/Model.schema.json
+apiVersion: relay.wyolet.dev/v1alpha3
+kind: Model
+metadata:
+    name: claude-mythos-5-2
+    displayName: Claude Mythos 5.2
+    owner:
+        kind: provider
+        name: anthropic
+    labels:
+        source: anthropic-docs
+        source_version: "2026-12-22"
+spec:
+    family: claude
+    productLine: mythos
+    capabilities:
+        chat: true
+        streaming: true
+        tools: true
+        vision: true
+        promptCache: true
+        reasoning: true
+        structuredOutputs: true
+        systemMessages: true
+        reasoningEfforts:
+            - low
+            - medium
+            - high
+            - xhigh
+            - max
+        defaultReasoningEffort: high
+    modalities:
+        input:
+            - text
+            - image
+        output:
+            - text
+    contextWindowInput: 1000000
+    contextWindowOutput: 128000
+    contextWindowTotal: 1000000
+    maxOutputTokens: 128000
+    knowledgeCutoff: "2026-06"
+    releaseDate: "2026-11-09"
+    snapshots:
+        - name: claude-mythos-5-2
+          releasedAt: "2026-11-09"
+    pointer: claude-mythos-5-2
+    # Same underlying model as claude-fable-5-2; access is verification-only
+    # (approved organizations), so most keys will see upstream 403/404.
+    aliases:
+        - claude-mythos-5-2[1m]

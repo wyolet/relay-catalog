@@ -64,6 +64,8 @@ spec:
         - anthropic/claude-fable-5-1
         - anthropic/claude-fable-5-2
         - anthropic/claude-mythos-5
+        - anthropic/claude-mythos-5-1
+        - anthropic/claude-mythos-5-2
     - ref: anthropic-build-rl
       models:
         - anthropic/claude-opus-5-6
