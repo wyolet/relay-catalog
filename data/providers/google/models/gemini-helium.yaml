@@ -1,0 +1,58 @@
+# yaml-language-server: $schema=https://relay-api.wyolet.dev/schemas/v1alpha3/Model.schema.json
+apiVersion: relay.wyolet.dev/v1alpha3
+kind: Model
+metadata:
+    name: gemini-helium
+    displayName: Gemini Helium
+    description: Google's fast, efficient Gemini model for high-volume workloads, parallel subagents, and everyday coding.
+    owner:
+        kind: provider
+        name: google
+    labels:
+        featured: "true"
+        source: models.dev
+        source_version: "2026-12-22"
+spec:
+    family: gemini
+    capabilities:
+        chat: true
+        streaming: true
+        tools: true
+        parallelTools: true
+        vision: true
+        reasoning: true
+        structuredOutputs: true
+        promptCache: true
+        batch: true
+        webSearch: true
+        fileInput: true
+        systemMessages: true
+        reasoningEfforts:
+            - minimal
+            - low
+            - medium
+            - high
+            - xhigh
+    modalities:
+        input:
+            - text
+            - image
+            - audio
+            - video
+            - file
+        output:
+            - text
+    contextWindowInput: 1048576
+    contextWindowOutput: 65536
+    contextWindowTotal: 1048576
+    releaseDate: "2026-12-18"
+    snapshots:
+        - name: gemini-helium
+          originalName: gemini-helium
+          releasedAt: "2026-12-18"
+    pointer: gemini-helium
+    tags:
+        - multimodal
+        - thinking
+        - structured-outputs
+        - agentic

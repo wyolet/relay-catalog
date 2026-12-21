@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://relay-api.wyolet.dev/schemas/v1alpha3/HostBinding.schema.json
+apiVersion: relay.wyolet.dev/v1alpha3
+kind: HostBinding
+metadata:
+  name: mistral-5-flash-on-mistral
+  displayName: mistral-5-flash via mistral
+spec:
+  model: mistral-5-flash
+  host: mistral
+  adapter: openai
+  enabled: true
+  snapshots:
+  - mistral-5-flash

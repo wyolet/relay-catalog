@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=https://relay-api.wyolet.dev/schemas/v1alpha3/HostBinding.schema.json
+apiVersion: relay.wyolet.dev/v1alpha3
+kind: HostBinding
+metadata:
+    name: claude-opus-5-6-on-anthropic
+    displayName: "Claude Opus 5.6 via anthropic"
+spec:
+    model: claude-opus-5-6
+    host: anthropic
+    adapter: anthropic
+    pricing: anthropic-claude-opus-5-6
